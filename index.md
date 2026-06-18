@@ -58,7 +58,7 @@ This task allows participants to explore identification of main topics that shou
     <div class="h3 m-0">Topics Released <a href="https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/dlawrie1_jh_edu/Er4p8SyZe5RHoUAWdJtjfMUBbWk09cmCJu1Hc1KDsJ8h3Q?e=Vv1f8j">[Link]</a></div>
   </li>
   <li class="step-item">
-    <div class="h3 m-0">August 14 2026</div>
+    <div class="h3 m-0">August 12 2026</div>
     <div class="h3 m-0">Submissions Due</div>
   </li>
   <li class="step-item">
