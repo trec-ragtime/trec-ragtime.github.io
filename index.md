@@ -54,8 +54,8 @@ This task allows participants to explore identification of main topics that shou
     <div class="h3 m-0">Track Guidelines Released</div>
   </li>
   <li class="step-item">
-    <div class="h3 m-0">Mid June 2026</div>
-    <div class="h3 m-0">Topics Released <a href="https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/dlawrie1_jh_edu/Er4p8SyZe5RHoUAWdJtjfMUBbWk09cmCJu1Hc1KDsJ8h3Q?e=Vv1f8j">[Link]</a></div>
+    <div class="h3 m-0">Late June 2026</div>
+    <!-- <div class="h3 m-0">Topics Released <a href="https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/dlawrie1_jh_edu/Er4p8SyZe5RHoUAWdJtjfMUBbWk09cmCJu1Hc1KDsJ8h3Q?e=Vv1f8j">[Link]</a></div> -->
   </li>
   <li class="step-item">
     <div class="h3 m-0">August 12 2026</div>
@@ -89,9 +89,7 @@ report generation. You can find more about NeuCLIR at the [TREC NeuCLIR website]
 Consider also participating in other RAG-related tracks at TREC 2026. 
 
 - [TREC RAG Track](https://trec-rag.github.io/)
-- [TREC BioGen Track](https://trec-biogen.github.io/docs/)
-- [TREC DRAGUN Track](https://trec-dragun.github.io/)
-- [TREC iKAT](https://www.trecikat.com/)
+- [TREC AutoJudge Track](https://trec-auto-judge.cs.unh.edu/)
 
 -------
 
