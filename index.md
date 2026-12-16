@@ -4,7 +4,16 @@ sidebar: 2025_sidebar.html
 
 # TREC RAGTIME
 
-*Last Updated: May 13 2026*
+*Last Updated: Dec 16 2026*
+
+<div class='register-banner'>
+    <div class='register-banner-items'>
+    RAGTIME will be back at TREC 2027! We are actively working on releasing the final scores for the 2026 submissions. <br/>
+    Please stay tuned for the updated guidelines and tasks for our 2027 edition. <br/>
+    Please also join the [Mailing List](https://groups.google.com/g/ragtime-participants) for updates. 
+    </div>
+</div>
+
 
 TREC RAGTIME is a [TREC](https://trec.nist.gov/) shared task to study and benchmark **report generation** from
 news in multiple languages.
