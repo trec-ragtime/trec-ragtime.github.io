@@ -8,9 +8,10 @@ sidebar: 2025_sidebar.html
 
 <div class='register-banner'>
     <div class='register-banner-items'>
-    RAGTIME will be back at TREC 2027! We are actively working on releasing the final scores for the 2026 submissions. <br/>
+    <b>RAGTIME will be back at TREC 2027!</b> <br/>
+    We are actively working on releasing the final scores for the 2026 submissions. <br/>
     Please stay tuned for the updated guidelines and tasks for our 2027 edition. <br/>
-    Please also join the [Mailing List](https://groups.google.com/g/ragtime-participants) for updates. 
+    Please also join the <a href="https://groups.google.com/g/ragtime-participants">Mailing List</a> for updates. 
     </div>
 </div>
 
